@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 
-<!-- Formularul pentru adăugarea și modificarea membrilor -->
+<!-- Formularul pentru adaugarea si modificarea membrilor -->
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -13,7 +13,6 @@
         android:orientation="vertical"
         android:padding="20dp">
 
-        <!-- Titlul formularului -->
         <TextView
             android:id="@+id/tvFormTitle"
             android:layout_width="match_parent"
@@ -25,7 +24,17 @@
             android:gravity="center"
             android:padding="12dp" />
 
-        <!-- Câmp pentru introducerea numelui -->
+        <!-- Imagine reprezentativa -->
+        <ImageView
+            android:id="@+id/ivMember"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_gravity="center"
+            android:src="@android:drawable/ic_menu_myplaces"
+            android:contentDescription="Imagine reprezentativa a membrului"
+            android:scaleType="centerInside"
+            android:padding="12dp" />
+
         <EditText
             android:id="@+id/etName"
             android:layout_width="match_parent"
@@ -34,7 +43,6 @@
             android:inputType="textCapWords"
             android:padding="12dp" />
 
-        <!-- Câmp pentru introducerea prenumelui -->
         <EditText
             android:id="@+id/etSurname"
             android:layout_width="match_parent"
@@ -43,7 +51,6 @@
             android:inputType="textCapWords"
             android:padding="12dp" />
 
-        <!-- Câmp pentru numărul de telefon -->
         <EditText
             android:id="@+id/etPhone"
             android:layout_width="match_parent"
@@ -52,7 +59,64 @@
             android:inputType="phone"
             android:padding="12dp" />
 
-        <!-- Selectarea genului -->
+        <!-- Data inscrierii -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Data înscrierii"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#172B4D"
+            android:paddingTop="16dp" />
+
+        <Button
+            android:id="@+id/btnEnrollmentDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Selectați data înscrierii" />
+
+        <!-- Ora antrenamentului -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ora preferată pentru antrenament"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#172B4D"
+            android:paddingTop="16dp" />
+
+        <Button
+            android:id="@+id/btnTrainingTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Selectați ora antrenamentului" />
+
+        <!-- Date fizice -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Date fizice"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#172B4D"
+            android:paddingTop="16dp" />
+
+        <EditText
+            android:id="@+id/etWeight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Greutate (kg)"
+            android:inputType="numberDecimal"
+            android:padding="12dp" />
+
+        <EditText
+            android:id="@+id/etHeight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Înălțime (cm)"
+            android:inputType="numberDecimal"
+            android:padding="12dp" />
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -82,7 +146,6 @@
 
         </RadioGroup>
 
-        <!-- Selectarea tipului de antrenament -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -98,7 +161,6 @@
             android:layout_height="wrap_content"
             android:padding="12dp" />
 
-        <!-- Selectarea abonamentului -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -114,14 +176,56 @@
             android:layout_height="wrap_content"
             android:padding="12dp" />
 
-        <!-- Obiectivul personal al membrului -->
         <CheckBox
             android:id="@+id/cbWeightLoss"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Scădere în greutate" />
 
-        <!-- Buton pentru salvarea datelor -->
+        <!-- Statutul membrului -->
+        <Switch
+            android:id="@+id/swMemberActive"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Membru activ"
+            android:checked="true"
+            android:paddingTop="12dp" />
+
+        <!-- Obiectivul de fitness -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Obiectiv de fitness (%)"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#172B4D"
+            android:paddingTop="16dp" />
+
+        <SeekBar
+            android:id="@+id/seekFitnessGoal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="50" />
+
+        <TextView
+            android:id="@+id/tvFitnessGoal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Obiectiv: 50%"
+            android:textColor="#172B4D"
+            android:textSize="16sp"
+            android:gravity="center" />
+
+        <ProgressBar
+            android:id="@+id/progressFitnessGoal"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="50"
+            android:layout_marginTop="8dp" />
+
         <Button
             android:id="@+id/btnSaveMember"
             android:layout_width="match_parent"
@@ -129,7 +233,6 @@
             android:text="Salvează membrul"
             android:layout_marginTop="20dp" />
 
-        <!-- Buton pentru revenirea la pagina principală -->
         <Button
             android:id="@+id/btnCancel"
             android:layout_width="match_parent"

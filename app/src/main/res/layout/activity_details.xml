@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Interfața pentru afișarea detaliilor membrului -->
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1F5FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Titlul paginii -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Detalii membru"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#17365D"
+            android:gravity="center"
+            android:layout_marginBottom="28dp"/>
+
+        <!-- Informatiile membrului -->
+        <TextView
+            android:id="@+id/tvDetailName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nume:"
+            android:textSize="20sp"
+            android:textColor="#222222"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/tvDetailSurname"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Prenume:"
+            android:textSize="20sp"
+            android:textColor="#222222"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/tvDetailPhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Telefon:"
+            android:textSize="20sp"
+            android:textColor="#222222"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/tvDetailGender"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gen:"
+            android:textSize="20sp"
+            android:textColor="#222222"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/tvDetailTraining"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Antrenament:"
+            android:textSize="20sp"
+            android:textColor="#222222"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Ora antrenamentului -->
+        <TextView
+            android:id="@+id/tvDetailTrainingTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ora antrenamentului:"
+            android:textSize="20sp"
+            android:textColor="#222222"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/tvDetailSubscription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Abonament:"
+            android:textSize="20sp"
+            android:textColor="#222222"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/tvDetailWeightLoss"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Obiectiv:"
+            android:textSize="20sp"
+            android:textColor="#222222"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Statutul membrului -->
+        <TextView
+            android:id="@+id/tvDetailMemberActive"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Statut membru:"
+            android:textSize="20sp"
+            android:textColor="#222222"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Obiectivul de fitness -->
+        <TextView
+            android:id="@+id/tvDetailFitnessGoal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Obiectiv fitness:"
+            android:textSize="20sp"
+            android:textColor="#222222"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Data inscrierii -->
+        <TextView
+            android:id="@+id/tvDetailEnrollmentDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Data înscrierii:"
+            android:textSize="20sp"
+            android:textColor="#222222"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Date fizice si indicele IMC -->
+        <TextView
+            android:id="@+id/tvDetailWeight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Greutate:"
+            android:textSize="20sp"
+            android:textColor="#222222"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/tvDetailHeight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Înălțime:"
+            android:textSize="20sp"
+            android:textColor="#222222"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/tvDetailBMI"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="IMC:"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#17365D"
+            android:layout_marginBottom="28dp"/>
+
+        <Button
+            android:id="@+id/btnEditMember"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Editează membrul" />
+
+        <Button
+            android:id="@+id/btnDeleteMember"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Șterge membrul" />
+
+        <!-- Buton de revenire -->
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Înapoi"/>
+
+    </LinearLayout>
+
+</ScrollView>

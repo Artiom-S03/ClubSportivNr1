@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_home"
+        android:title="Pagina principala" />
+
+    <item
+        android:id="@+id/menu_add_member"
+        android:title="Adauga membru" />
+
+    <item
+        android:id="@+id/menu_about"
+        android:title="Despre aplicatie" />
+
+</menu>
